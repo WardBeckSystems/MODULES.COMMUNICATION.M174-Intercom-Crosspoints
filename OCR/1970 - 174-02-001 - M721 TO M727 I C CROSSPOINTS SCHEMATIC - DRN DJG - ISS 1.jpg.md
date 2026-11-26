@@ -36,7 +36,7 @@ Wide schematic strip of several small transistor switching circuits on grid pape
 - **Words (OCR):** 47 in 44 lines: "/35 · Rio · 472s · 47k · DOr · 725 · NORMALLY · M727 · ook · PART · (FOLL · BITCNED
 - **Wiring (first pass):** 69 connected wire groups from 510 runs; labelled ends: 56 mm → Sot; 27 mm → 47k, ook; 26 mm → Rio; 22 mm → 47k; 16 mm → Sot
 
-Every curve, box, word and wire group: [1970 - 174-02-001 - M721 TO M727 I C CROSSPOINTS SCHEMATIC - DRN DJG - ISS 1 (traced).json](../SCHEMATICS/1970%20-%20174-02-001%20-%20M721%20TO%20M727%20I%20C%20CROSSPOINTS%20SCHEMATIC%20-%20DRN%20DJG%20-%20ISS%201%20(traced).json) (the CAD file: `1970 - 174-02-001 - M721 TO M727 I C CROSSPOINTS SCHEMATIC - DRN DJG - ISS 1 (traced).dxf`).
+Every curve, box, word and wire group: [1970 - 174-02-001 - M721 TO M727 I C CROSSPOINTS SCHEMATIC - DRN DJG - ISS 1 (traced).json](../SCHEMATICS/1970%20-%20174-02-001%20-%20M721%20TO%20M727%20I%20C%20CROSSPOINTS%20SCHEMATIC%20-%20DRN%20DJG%20-%20ISS%201%20%28traced%29.json) (the CAD file: `1970 - 174-02-001 - M721 TO M727 I C CROSSPOINTS SCHEMATIC - DRN DJG - ISS 1 (traced).dxf`).
 
 ## Full text
 
