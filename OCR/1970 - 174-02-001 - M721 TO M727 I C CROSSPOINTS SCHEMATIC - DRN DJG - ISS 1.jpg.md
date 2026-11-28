@@ -1,5 +1,5 @@
 # 1970 - 174-02-001 - M721 TO M727 I C CROSSPOINTS SCHEMATIC - DRN DJG - ISS 1.jpg
-Wiki page: [M174](../../../../PAGES/M174.md)
+Wiki page: [M174](../)
 
 
 - **Year:** 1970 (title block date)

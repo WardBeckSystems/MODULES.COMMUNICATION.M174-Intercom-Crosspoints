@@ -1,6 +1,6 @@
 # M174 Intercom Crosspoints · Communication
 
-Ward-Beck Systems M174, 1970|3. Wiki page: [M174 on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/PAGES/M174.html)
+Ward-Beck Systems M174, 1970|3. Wiki page: [M174 on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/MODULES.COMMUNICATION.M174-Intercom-Crosspoints/)
 
 | Folder | What is in it | Files |
 |---|---|---|
